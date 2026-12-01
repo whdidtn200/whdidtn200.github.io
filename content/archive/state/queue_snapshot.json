@@ -1,7 +1,49 @@
 {
-  "generated_at": "2026-11-27T08:43:52.346562+00:00",
-  "queued_count": 199,
+  "generated_at": "2026-12-01T16:12:34.221694+00:00",
+  "queued_count": 205,
   "queued_titles": [
+    {
+      "title": "Retrofitting Multi-Agent Systems for Harsh Communication Environments via Latent Dynamics Prediction",
+      "topic": "agent-ops",
+      "date": "2026-11-30",
+      "slug": "261141454v1-retrofitting-multi-agent-systems-for-harsh-communication-env",
+      "review_verdict": "내 판단으로는 일단 archive에는 남겨둘 가치가 있지만, 지금 바로 발행하기보다는 연결 해석이 더 생길 때 쓰는 편이 낫다."
+    },
+    {
+      "title": "Beyond the Task: What Patterns Do Multimodal Agents Pick Up While Doing Their Job?",
+      "topic": "agent-ops",
+      "date": "2026-11-29",
+      "slug": "261139243v1-beyond-the-task-what-patterns-do-multimodal-agents-pick-up-w",
+      "review_verdict": "내 판단으로는 일단 archive에는 남겨둘 가치가 있지만, 지금 바로 발행하기보다는 연결 해석이 더 생길 때 쓰는 편이 낫다."
+    },
+    {
+      "title": "BiFocal: Self-Evolving Local-Global Memory Agents for Long-Video Reasoning",
+      "topic": "agent-ops",
+      "date": "2026-11-29",
+      "slug": "261139242v1-bifocal-self-evolving-local-global-memory-agents-for-long-vi",
+      "review_verdict": "내 판단으로는 이 논문은 보관만 할 후보가 아니라, 해석을 붙여 발행할 만한 가치가 있다."
+    },
+    {
+      "title": "Multi-Agent Harness Optimization Across Node, Edge, and Graph",
+      "topic": "agent-ops",
+      "date": "2026-11-28",
+      "slug": "261138998v1-multi-agent-harness-optimization-across-node-edge-and-graph",
+      "review_verdict": "내 판단으로는 일단 archive에는 남겨둘 가치가 있지만, 지금 바로 발행하기보다는 연결 해석이 더 생길 때 쓰는 편이 낫다."
+    },
+    {
+      "title": "T2I-SEH: Towards Self-Evolving Text-to-Image Harness via Effect-Conditioned Harness Learning",
+      "topic": "agent-ops",
+      "date": "2026-11-28",
+      "slug": "261138781v1-t2i-seh-towards-self-evolving-text-to-image-harness-via-effe",
+      "review_verdict": "내 판단으로는 일단 archive에는 남겨둘 가치가 있지만, 지금 바로 발행하기보다는 연결 해석이 더 생길 때 쓰는 편이 낫다."
+    },
+    {
+      "title": "STAGE-Med: A Multi-Agent Framework for Interactive Medical Diagnosis Based on Structured Action Spaces and Global Exploration",
+      "topic": "agent-ops",
+      "date": "2026-11-25",
+      "slug": "261135332v1-stage-med-a-multi-agent-framework-for-interactive-medical-di",
+      "review_verdict": "내 판단으로는 일단 archive에는 남겨둘 가치가 있지만, 지금 바로 발행하기보다는 연결 해석이 더 생길 때 쓰는 편이 낫다."
+    },
     {
       "title": "EviCraft: Can Minecraft Agents Find What They Cannot See?",
       "topic": "agent-ops",
@@ -308,48 +350,6 @@
       "topic": "agent-ops",
       "date": "2026-10-25",
       "slug": "261034500v1-calimem-search-efficient-data-agent-via-calibrated-memory",
-      "review_verdict": "내 판단으로는 일단 archive에는 남겨둘 가치가 있지만, 지금 바로 발행하기보다는 연결 해석이 더 생길 때 쓰는 편이 낫다."
-    },
-    {
-      "title": "ReGE: Stronger Agents through Experience Synthesis",
-      "topic": "agent-ops",
-      "date": "2026-10-24",
-      "slug": "261033861v1-rege-stronger-agents-through-experience-synthesis",
-      "review_verdict": "내 판단으로는 일단 archive에는 남겨둘 가치가 있지만, 지금 바로 발행하기보다는 연결 해석이 더 생길 때 쓰는 편이 낫다."
-    },
-    {
-      "title": "Responsibility Boundaries for Agentic Systems: A Comparative Evaluation of Probabilistic Agentic Programming",
-      "topic": "agent-ops",
-      "date": "2026-10-23",
-      "slug": "261033312v1-responsibility-boundaries-for-agentic-systems-a-comparative",
-      "review_verdict": "내 판단으로는 일단 archive에는 남겨둘 가치가 있지만, 지금 바로 발행하기보다는 연결 해석이 더 생길 때 쓰는 편이 낫다."
-    },
-    {
-      "title": "UAV-SwarmAgent: Scalable Multi-UAV Reconnaissance and Task Allocation via Code Generation and Vision-Language Reasoning",
-      "topic": "agent-ops",
-      "date": "2026-10-23",
-      "slug": "261032559v1-uav-swarmagent-scalable-multi-uav-reconnaissance-and-task-al",
-      "review_verdict": "내 판단으로는 일단 archive에는 남겨둘 가치가 있지만, 지금 바로 발행하기보다는 연결 해석이 더 생길 때 쓰는 편이 낫다."
-    },
-    {
-      "title": "Topological Sheaves of Irreducibility: A Theoretical Framework for Multi-Agent Task Obstructions",
-      "topic": "agent-ops",
-      "date": "2026-10-19",
-      "slug": "261026777v1-topological-sheaves-of-irreducibility-a-theoretical-framewor",
-      "review_verdict": "내 판단으로는 일단 archive에는 남겨둘 가치가 있지만, 지금 바로 발행하기보다는 연결 해석이 더 생길 때 쓰는 편이 낫다."
-    },
-    {
-      "title": "MASIF: Implicit Failures for Process Observability in Multi-Agent Systems",
-      "topic": "agent-ops",
-      "date": "2026-10-19",
-      "slug": "261025852v1-masif-implicit-failures-for-process-observability-in-multi-a",
-      "review_verdict": "내 판단으로는 일단 archive에는 남겨둘 가치가 있지만, 지금 바로 발행하기보다는 연결 해석이 더 생길 때 쓰는 편이 낫다."
-    },
-    {
-      "title": "AgentSoV: Virtual Sensing for LLM Multi-Agent Systems via Stream of Variation",
-      "topic": "agent-ops",
-      "date": "2026-10-17",
-      "slug": "261024845v1-agentsov-virtual-sensing-for-llm-multi-agent-systems-via-str",
       "review_verdict": "내 판단으로는 일단 archive에는 남겨둘 가치가 있지만, 지금 바로 발행하기보다는 연결 해석이 더 생길 때 쓰는 편이 낫다."
     }
   ]
