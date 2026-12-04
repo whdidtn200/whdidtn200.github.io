@@ -1,7 +1,42 @@
 {
-  "generated_at": "2026-12-01T16:12:34.221694+00:00",
-  "queued_count": 205,
+  "generated_at": "2026-12-04T01:10:29.445902+00:00",
+  "queued_count": 210,
   "queued_titles": [
+    {
+      "title": "Secure-Miner: Improving Secure Code Generation for LLMs by Mining Secure Coding Practices",
+      "topic": "agent-ops",
+      "date": "2026-12-02",
+      "slug": "261203700v1-secure-miner-improving-secure-code-generation-for-llms-by-mi",
+      "review_verdict": "내 판단으로는 일단 archive에는 남겨둘 가치가 있지만, 지금 바로 발행하기보다는 연결 해석이 더 생길 때 쓰는 편이 낫다."
+    },
+    {
+      "title": "ReMAS: Cross-Scenario Reusable Workflow Design for Multi-Agent Systems",
+      "topic": "agent-ops",
+      "date": "2026-12-02",
+      "slug": "261203298v1-remas-cross-scenario-reusable-workflow-design-for-multi-agen",
+      "review_verdict": "내 판단으로는 일단 archive에는 남겨둘 가치가 있지만, 지금 바로 발행하기보다는 연결 해석이 더 생길 때 쓰는 편이 낫다."
+    },
+    {
+      "title": "DecoTrace: Reducing Topology Traces in LLM Multi-Agent Systems",
+      "topic": "agent-ops",
+      "date": "2026-12-01",
+      "slug": "261201744v1-decotrace-reducing-topology-traces-in-llm-multi-agent-system",
+      "review_verdict": "내 판단으로는 일단 archive에는 남겨둘 가치가 있지만, 지금 바로 발행하기보다는 연결 해석이 더 생길 때 쓰는 편이 낫다."
+    },
+    {
+      "title": "AID-CIF: An AI-Enhanced Dynamic Curriculum Integration Framework for Agent-Mediated Education",
+      "topic": "agent-ops",
+      "date": "2026-12-01",
+      "slug": "261200952v2-aid-cif-an-ai-enhanced-dynamic-curriculum-integration-framew",
+      "review_verdict": "내 판단으로는 일단 archive에는 남겨둘 가치가 있지만, 지금 바로 발행하기보다는 연결 해석이 더 생길 때 쓰는 편이 낫다."
+    },
+    {
+      "title": "Copula: Sound Sharing of Stochastic Nodes Across Runs of Agentic Systems",
+      "topic": "agent-ops",
+      "date": "2026-12-01",
+      "slug": "261200629v1-copula-sound-sharing-of-stochastic-nodes-across-runs-of-agen",
+      "review_verdict": "내 판단으로는 일단 archive에는 남겨둘 가치가 있지만, 지금 바로 발행하기보다는 연결 해석이 더 생길 때 쓰는 편이 낫다."
+    },
     {
       "title": "Retrofitting Multi-Agent Systems for Harsh Communication Environments via Latent Dynamics Prediction",
       "topic": "agent-ops",
@@ -315,41 +350,6 @@
       "topic": "agent-ops",
       "date": "2026-10-29",
       "slug": "261040293v1-maservebench-benchmarking-multi-agent-llm-serving-systems-wi",
-      "review_verdict": "내 판단으로는 일단 archive에는 남겨둘 가치가 있지만, 지금 바로 발행하기보다는 연결 해석이 더 생길 때 쓰는 편이 낫다."
-    },
-    {
-      "title": "MAS-Loop: Beyond One-Shot Orchestration towards Self-Evolving Multi-Agent Systems",
-      "topic": "agent-ops",
-      "date": "2026-10-28",
-      "slug": "261038946v1-mas-loop-beyond-one-shot-orchestration-towards-self-evolving",
-      "review_verdict": "내 판단으로는 일단 archive에는 남겨둘 가치가 있지만, 지금 바로 발행하기보다는 연결 해석이 더 생길 때 쓰는 편이 낫다."
-    },
-    {
-      "title": "Beyond Federated Learning: Decentralized Agentic Systems for Self-Evolving Clinical Intelligence",
-      "topic": "agent-ops",
-      "date": "2026-10-26",
-      "slug": "261035453v1-beyond-federated-learning-decentralized-agentic-systems-for",
-      "review_verdict": "내 판단으로는 일단 archive에는 남겨둘 가치가 있지만, 지금 바로 발행하기보다는 연결 해석이 더 생길 때 쓰는 편이 낫다."
-    },
-    {
-      "title": "Silent and Costly: Characterizing and Detecting Prompt-Caching Mis-Integration in LLM Agents",
-      "topic": "agent-ops",
-      "date": "2026-10-26",
-      "slug": "261034817v2-silent-and-costly-characterizing-and-detecting-prompt-cachin",
-      "review_verdict": "내 판단으로는 일단 archive에는 남겨둘 가치가 있지만, 지금 바로 발행하기보다는 연결 해석이 더 생길 때 쓰는 편이 낫다."
-    },
-    {
-      "title": "Silent and Costly: Characterizing and Detecting Prompt-Caching Mis-Integration in LLM Agents",
-      "topic": "agent-ops",
-      "date": "2026-10-26",
-      "slug": "261034817v1-silent-and-costly-characterizing-and-detecting-prompt-cachin",
-      "review_verdict": "내 판단으로는 일단 archive에는 남겨둘 가치가 있지만, 지금 바로 발행하기보다는 연결 해석이 더 생길 때 쓰는 편이 낫다."
-    },
-    {
-      "title": "CaliMem: Search-Efficient Data Agent via Calibrated Memory",
-      "topic": "agent-ops",
-      "date": "2026-10-25",
-      "slug": "261034500v1-calimem-search-efficient-data-agent-via-calibrated-memory",
       "review_verdict": "내 판단으로는 일단 archive에는 남겨둘 가치가 있지만, 지금 바로 발행하기보다는 연결 해석이 더 생길 때 쓰는 편이 낫다."
     }
   ]

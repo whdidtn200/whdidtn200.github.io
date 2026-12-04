@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-02",
+  "slug": "261203549v1-the-hidden-adapter-transductive-standardisation-in-time-seri",
+  "title": "The Hidden Adapter: Transductive Standardisation in Time Series Domain Adaptation",
+  "source_type": "arxiv-api",
+  "topic": "bearing-diagnosis",
+  "categories": [
+    "phm",
+    "cs.LG"
+  ],
+  "tags": [
+    "arXiv",
+    "MALT",
+    "bearing-diagnosis"
+  ],
+  "summary": [
+    "A classifier trained on time series from one person, device or operating condition often performs worse on another.",
+    "Domain adaptation addresses this problem, but its measured benefit depends on how the input data are prepared.",
+    "This study examines a preprocessing convention in the released AdaTime benchmark and related implementations: each test file is standardised using its own mean and standard deviation."
+  ],
+  "key_points": [
+    "Domain adaptation addresses this problem, but its measured benefit depends on how the input data are prepared.",
+    "This study examines a preprocessing convention in the released AdaTime benchmark and related implementations: each test file is standardised using its own mean and standard deviation."
+  ],
+  "operator_view": [
+    "MALT는 논문 초록을 그대로 복제하지 않고, 철도 PHM과 운영 자동화 관점에서 다시 읽는다.",
+    "예약 발행 체계에서는 최신성보다 실제 적용 가능성이 높은 논문을 우선한다."
+  ],
+  "application_notes": [
+    "현장 적용 시 어떤 센서, 운영 루프, 검증 절차와 연결할 수 있는지를 먼저 본다.",
+    "기존 블로그의 PHM, Observability, Agentic AI 글과 연결될 수 있는 논문만 발행 후보로 삼는다."
+  ],
+  "limitations": [
+    "초록 기반 초안이라 세부 실험 설정과 한계는 발행 전 보강이 필요하다.",
+    "실제 배포 전에는 본문 원문과 도표를 다시 확인하는 절차가 권장된다."
+  ],
+  "sources": [
+    {
+      "label": "arXiv abs",
+      "url": "http://arxiv.org/abs/2612.03549v1"
+    },
+    {
+      "label": "arXiv pdf",
+      "url": "https://arxiv.org/pdf/2612.03549v1"
+    }
+  ],
+  "authors": [
+    "Simhaa T T"
+  ],
+  "abstract": "A classifier trained on time series from one person, device or operating condition often performs worse on another. Domain adaptation addresses this problem, but its measured benefit depends on how the input data are prepared. This study examines a preprocessing convention in the released AdaTime benchmark and related implementations: each test file is standardised using its own mean and standard deviation. These statistics use the entire unlabelled test set, even when the model is trained only on source data. Changing only the input statistics raises mean macro-F1 (the class-averaged F1 score) by 4.8-15.0 points across four datasets. Conversely, replacing test statistics with source training statistics reduces scores by 6.1-14.8 points, averaged over four adaptation methods per dataset. Calibration on a separate unlabelled target split produces mean scores close to those obtained with the complete test set. Random offset augmentation during training also reduces the performance gap on activity recognition, but not on bearing fault diagnosis. In controlled online experiments, batch normalisation-based adaptation performs poorly when successive windows belong to the same class. These results support reporting preprocessing, calibration and model adaptation separately, with explicit statements of which target samples are available at inference.",
+  "entry_id": "http://arxiv.org/abs/2612.03549v1",
+  "arxiv_id": "2612.03549v1",
+  "published_at": "2026-12-02T10:06:56Z",
+  "review": {
+    "why_selected": "이 논문은 철도 설비, 센서, 고장 진단 같은 블로그 핵심 축과 직접 연결된다. 그래서 단순히 최신 논문이라서가 아니라, 지금 블로그 독자에게 바로 설명할 이유가 있는 후보로 봤다.",
+    "interpretation": "내가 이 논문에서 중요하게 보는 건 알고리즘 이름보다도 `운영 중 변하는 데이터에 버틸 수 있는가`다. 철도처럼 계절, 속도, 하중, 노선 상태가 흔들리는 환경에서는 오프라인 정확도보다 온라인 적응력이 더 실질적인 경쟁력이다.",
+    "applicability": "실무 적용 장면도 비교적 선명하다. 정비 시점 판단, 이상 징후 조기 탐지, 센서 이벤트 해석 같은 흐름으로 바로 이어 설명할 수 있다.",
+    "caution": "이런 류의 논문은 정리와 분류의 가치가 크지만, 그대로 발행하면 요약문처럼 보이기 쉽다. 그래서 반드시 내가 왜 이 분류가 중요한지 해석을 덧붙여야 한다.",
+    "verdict": "내 판단으로는 이 논문은 보관만 할 후보가 아니라, 해석을 붙여 발행할 만한 가치가 있다."
+  }
+}
