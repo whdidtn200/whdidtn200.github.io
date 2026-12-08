@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-04",
+  "slug": "261207122v1-same-look-different-physics-active-online-physical-identific",
+  "title": "Same Look, Different Physics: Active Online Physical Identification for Precise Manipulation",
+  "source_type": "arxiv-api",
+  "topic": "agent-ops",
+  "categories": [
+    "ai",
+    "cs.RO"
+  ],
+  "tags": [
+    "arXiv",
+    "MALT",
+    "agent-ops"
+  ],
+  "summary": [
+    "Objects with identical appearances can exhibit different contact dynamics due to hidden mass distributions and friction, making precise manipulation difficult from static RGB observations alone.",
+    "We propose Active-Probing System Identification (AP-SysID), a modular framework that uses a lightweight MLP with fewer than 60K parameters and separates physical identification from downstream action planning.",
+    "Following an interact, identify, and plan principle, AP-SysID estimates friction and planar center of mass from interaction history, with dedicated probing providing additional motion responses."
+  ],
+  "key_points": [
+    "We propose Active-Probing System Identification (AP-SysID), a modular framework that uses a lightweight MLP with fewer than 60K parameters and separates physical identification from downstream action planning.",
+    "Following an interact, identify, and plan principle, AP-SysID estimates friction and planar center of mass from interaction history, with dedicated probing providing additional motion responses."
+  ],
+  "operator_view": [
+    "MALT는 논문 초록을 그대로 복제하지 않고, 철도 PHM과 운영 자동화 관점에서 다시 읽는다.",
+    "예약 발행 체계에서는 최신성보다 실제 적용 가능성이 높은 논문을 우선한다."
+  ],
+  "application_notes": [
+    "현장 적용 시 어떤 센서, 운영 루프, 검증 절차와 연결할 수 있는지를 먼저 본다.",
+    "기존 블로그의 PHM, Observability, Agentic AI 글과 연결될 수 있는 논문만 발행 후보로 삼는다."
+  ],
+  "limitations": [
+    "초록 기반 초안이라 세부 실험 설정과 한계는 발행 전 보강이 필요하다.",
+    "실제 배포 전에는 본문 원문과 도표를 다시 확인하는 절차가 권장된다."
+  ],
+  "sources": [
+    {
+      "label": "arXiv abs",
+      "url": "http://arxiv.org/abs/2612.07122v1"
+    },
+    {
+      "label": "arXiv pdf",
+      "url": "https://arxiv.org/pdf/2612.07122v1"
+    }
+  ],
+  "authors": [
+    "Weixing Chen",
+    "Yue Chen",
+    "Tianhao Cai",
+    "Tao Pu",
+    "Yang Liu",
+    "Liang Lin"
+  ],
+  "abstract": "Objects with identical appearances can exhibit different contact dynamics due to hidden mass distributions and friction, making precise manipulation difficult from static RGB observations alone. We propose Active-Probing System Identification (AP-SysID), a modular framework that uses a lightweight MLP with fewer than 60K parameters and separates physical identification from downstream action planning. Following an interact, identify, and plan principle, AP-SysID estimates friction and planar center of mass from interaction history, with dedicated probing providing additional motion responses. A lightweight estimator predicts physical parameters, which are projected onto a feasible assembly domain and exposed as an explicit state to downstream planners. Physical estimates are updated after interactions while network weights remain frozen during deployment. To evaluate this framework under controlled physical variations, we introduce VIP-Bench, a benchmark of Visually Identical objects with different Physics, comprising paired visible- and hidden-counterweight conditions. AP-SysID provides an explicit physical state interface for downstream planners, such as MPC and agentic systems. Experiments demonstrate IoU gains exceeding 10 percentage points with MPC and improved manipulation with agentic systems. With only 23 real-world interaction responses and simulation replay for adaptation, AP-SysID further improves real-robot manipulation across multiple downstream systems while keeping estimator weights frozen during deployment. Code is available at https://hcplab-sysu.github.io/AP-SysID.",
+  "entry_id": "http://arxiv.org/abs/2612.07122v1",
+  "arxiv_id": "2612.07122v1",
+  "published_at": "2026-12-04T09:15:16Z",
+  "review": {
+    "why_selected": "주제는 블로그 범위 안에 있지만, 제목만으로 현장 가치가 즉시 드러나는 논문은 아니다. 그래서 발행 여부는 내가 실무 연결고리를 얼마나 분명하게 설명할 수 있는지에 달려 있다고 봤다.",
+    "interpretation": "내가 이 논문에서 중요하게 보는 건 알고리즘 이름보다도 `운영 중 변하는 데이터에 버틸 수 있는가`다. 철도처럼 계절, 속도, 하중, 노선 상태가 흔들리는 환경에서는 오프라인 정확도보다 온라인 적응력이 더 실질적인 경쟁력이다.",
+    "applicability": "당장 현장에 꽂히는 타입은 아니고, 기존 글과 묶어서 해석형 포스트로 재구성할 때 더 힘을 받을 논문으로 본다.",
+    "caution": "이런 류의 논문은 정리와 분류의 가치가 크지만, 그대로 발행하면 요약문처럼 보이기 쉽다. 그래서 반드시 내가 왜 이 분류가 중요한지 해석을 덧붙여야 한다.",
+    "verdict": "내 판단으로는 일단 archive에는 남겨둘 가치가 있지만, 지금 바로 발행하기보다는 연결 해석이 더 생길 때 쓰는 편이 낫다."
+  }
+}

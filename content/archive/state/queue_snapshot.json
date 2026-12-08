@@ -1,7 +1,49 @@
 {
-  "generated_at": "2026-12-04T01:10:29.445902+00:00",
-  "queued_count": 210,
+  "generated_at": "2026-12-08T10:59:11.181272+00:00",
+  "queued_count": 216,
   "queued_titles": [
+    {
+      "title": "Checkpoints and Rollbacks: Towards Operational Governance in Agentic AI Networking in 6G",
+      "topic": "agent-ops",
+      "date": "2026-12-07",
+      "slug": "261211301v1-checkpoints-and-rollbacks-towards-operational-governance-in",
+      "review_verdict": "내 판단으로는 일단 archive에는 남겨둘 가치가 있지만, 지금 바로 발행하기보다는 연결 해석이 더 생길 때 쓰는 편이 낫다."
+    },
+    {
+      "title": "Distributed Natural Policy Gradient Primal-Dual Methods for Constrained Multi-Agent Reinforcement Learning",
+      "topic": "agent-ops",
+      "date": "2026-12-07",
+      "slug": "261210422v1-distributed-natural-policy-gradient-primal-dual-methods-for",
+      "review_verdict": "내 판단으로는 일단 archive에는 남겨둘 가치가 있지만, 지금 바로 발행하기보다는 연결 해석이 더 생길 때 쓰는 편이 낫다."
+    },
+    {
+      "title": "3D-Containment control of heterogeneous multi-agent systems using wave equations with experimental validation",
+      "topic": "agent-ops",
+      "date": "2026-12-06",
+      "slug": "261209998v1-3d-containment-control-of-heterogeneous-multi-agent-systems",
+      "review_verdict": "내 판단으로는 일단 archive에는 남겨둘 가치가 있지만, 지금 바로 발행하기보다는 연결 해석이 더 생길 때 쓰는 편이 낫다."
+    },
+    {
+      "title": "EverWorld: Explore, Interact, and Revisit a Persistent World in Long-Horizon Video Generation",
+      "topic": "agent-ops",
+      "date": "2026-12-05",
+      "slug": "261208518v1-everworld-explore-interact-and-revisit-a-persistent-world-in",
+      "review_verdict": "내 판단으로는 일단 archive에는 남겨둘 가치가 있지만, 지금 바로 발행하기보다는 연결 해석이 더 생길 때 쓰는 편이 낫다."
+    },
+    {
+      "title": "Repo2Reproduce: An Agentic System Guided by Skills and Tools for Reproducing ML Research on AMD ROCm",
+      "topic": "agent-ops",
+      "date": "2026-12-04",
+      "slug": "261207445v1-repo2reproduce-an-agentic-system-guided-by-skills-and-tools",
+      "review_verdict": "내 판단으로는 일단 archive에는 남겨둘 가치가 있지만, 지금 바로 발행하기보다는 연결 해석이 더 생길 때 쓰는 편이 낫다."
+    },
+    {
+      "title": "Same Look, Different Physics: Active Online Physical Identification for Precise Manipulation",
+      "topic": "agent-ops",
+      "date": "2026-12-04",
+      "slug": "261207122v1-same-look-different-physics-active-online-physical-identific",
+      "review_verdict": "내 판단으로는 일단 archive에는 남겨둘 가치가 있지만, 지금 바로 발행하기보다는 연결 해석이 더 생길 때 쓰는 편이 낫다."
+    },
     {
       "title": "Secure-Miner: Improving Secure Code Generation for LLMs by Mining Secure Coding Practices",
       "topic": "agent-ops",
@@ -308,48 +350,6 @@
       "topic": "agent-ops",
       "date": "2026-11-02",
       "slug": "261102691v1-closing-the-dynamics-gap-through-self-directed-robotic-inter",
-      "review_verdict": "내 판단으로는 일단 archive에는 남겨둘 가치가 있지만, 지금 바로 발행하기보다는 연결 해석이 더 생길 때 쓰는 편이 낫다."
-    },
-    {
-      "title": "TAC-CoT: Tool-Empowered Implicit Chain-of-Thought via Interleaving Explicit Tokens",
-      "topic": "agent-ops",
-      "date": "2026-11-01",
-      "slug": "261101926v1-tac-cot-tool-empowered-implicit-chain-of-thought-via-interle",
-      "review_verdict": "내 판단으로는 일단 archive에는 남겨둘 가치가 있지만, 지금 바로 발행하기보다는 연결 해석이 더 생길 때 쓰는 편이 낫다."
-    },
-    {
-      "title": "MemHarmBench: Evaluating Cross-Session Prompt Injection in Memory-Persistent AI Agents",
-      "topic": "agent-ops",
-      "date": "2026-11-01",
-      "slug": "261101700v1-memharmbench-evaluating-cross-session-prompt-injection-in-me",
-      "review_verdict": "내 판단으로는 일단 archive에는 남겨둘 가치가 있지만, 지금 바로 발행하기보다는 연결 해석이 더 생길 때 쓰는 편이 낫다."
-    },
-    {
-      "title": "Renormalized Cellular Intelligence: When Does Model Reduction Preserve Collective Capability?",
-      "topic": "agent-ops",
-      "date": "2026-11-01",
-      "slug": "261101441v1-renormalized-cellular-intelligence-when-does-model-reduction",
-      "review_verdict": "내 판단으로는 일단 archive에는 남겨둘 가치가 있지만, 지금 바로 발행하기보다는 연결 해석이 더 생길 때 쓰는 편이 낫다."
-    },
-    {
-      "title": "GURU: A Hierarchical Neuro-Symbolic Multi-Agent System for Verification-Aware Automation of Mission-Critical Digital Engineering and Operations",
-      "topic": "agent-ops",
-      "date": "2026-10-31",
-      "slug": "261101001v1-guru-a-hierarchical-neuro-symbolic-multi-agent-system-for-ve",
-      "review_verdict": "내 판단으로는 일단 archive에는 남겨둘 가치가 있지만, 지금 바로 발행하기보다는 연결 해석이 더 생길 때 쓰는 편이 낫다."
-    },
-    {
-      "title": "RFW-A: Agentic Procedural Generation of 400K Articulated Assets over 500 Categories",
-      "topic": "agent-ops",
-      "date": "2026-10-29",
-      "slug": "261040333v1-rfw-a-agentic-procedural-generation-of-400k-articulated-asse",
-      "review_verdict": "내 판단으로는 일단 archive에는 남겨둘 가치가 있지만, 지금 바로 발행하기보다는 연결 해석이 더 생길 때 쓰는 편이 낫다."
-    },
-    {
-      "title": "MAServeBench: Benchmarking Multi-Agent LLM Serving Systems with Hierarchical Collaboration Workloads",
-      "topic": "agent-ops",
-      "date": "2026-10-29",
-      "slug": "261040293v1-maservebench-benchmarking-multi-agent-llm-serving-systems-wi",
       "review_verdict": "내 판단으로는 일단 archive에는 남겨둘 가치가 있지만, 지금 바로 발행하기보다는 연결 해석이 더 생길 때 쓰는 편이 낫다."
     }
   ]

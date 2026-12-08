@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-07",
+  "slug": "261211301v1-checkpoints-and-rollbacks-towards-operational-governance-in",
+  "title": "Checkpoints and Rollbacks: Towards Operational Governance in Agentic AI Networking in 6G",
+  "source_type": "arxiv-api",
+  "topic": "agent-ops",
+  "categories": [
+    "ai",
+    "cs.NI"
+  ],
+  "tags": [
+    "arXiv",
+    "MALT",
+    "agent-ops"
+  ],
+  "summary": [
+    "The ongoing 3GPP work on 6G places two trends at the center of the mobile system: agentic systems built on large language models (LLMs), and non-terrestrial access.",
+    "Despite its rapid development, what remains widely unaddressed is the important aspect of operational governance, i.e., how an agent bounds, undoes, and verifies the changes it applies to a running network, including the non-terrestrial network segment, and whether its report of success can be trusted.",
+    "This paper proposes a hierarchical, multi-agent, intent-based system (IBS) in which a dedicated decision model can make decisions under infrastructure constraints, while the multi-domain mobile network verifies every decision and does not rely solely on agent reports."
+  ],
+  "key_points": [
+    "Despite its rapid development, what remains widely unaddressed is the important aspect of operational governance, i.e., how an agent bounds, undoes, and verifies the changes it applies to a running network, including the non-terrestrial network segment, and whether its report of success can be trusted.",
+    "This paper proposes a hierarchical, multi-agent, intent-based system (IBS) in which a dedicated decision model can make decisions under infrastructure constraints, while the multi-domain mobile network verifies every decision and does not rely solely on agent reports."
+  ],
+  "operator_view": [
+    "MALT는 논문 초록을 그대로 복제하지 않고, 철도 PHM과 운영 자동화 관점에서 다시 읽는다.",
+    "예약 발행 체계에서는 최신성보다 실제 적용 가능성이 높은 논문을 우선한다."
+  ],
+  "application_notes": [
+    "현장 적용 시 어떤 센서, 운영 루프, 검증 절차와 연결할 수 있는지를 먼저 본다.",
+    "기존 블로그의 PHM, Observability, Agentic AI 글과 연결될 수 있는 논문만 발행 후보로 삼는다."
+  ],
+  "limitations": [
+    "초록 기반 초안이라 세부 실험 설정과 한계는 발행 전 보강이 필요하다.",
+    "실제 배포 전에는 본문 원문과 도표를 다시 확인하는 절차가 권장된다."
+  ],
+  "sources": [
+    {
+      "label": "arXiv abs",
+      "url": "http://arxiv.org/abs/2612.11301v1"
+    },
+    {
+      "label": "arXiv pdf",
+      "url": "https://arxiv.org/pdf/2612.11301v1"
+    }
+  ],
+  "authors": [
+    "Iulisloi Zacarias",
+    "Fin Gentzen",
+    "Marla Grunewald",
+    "Admela Jukan"
+  ],
+  "abstract": "The ongoing 3GPP work on 6G places two trends at the center of the mobile system: agentic systems built on large language models (LLMs), and non-terrestrial access. Despite its rapid development, what remains widely unaddressed is the important aspect of operational governance, i.e., how an agent bounds, undoes, and verifies the changes it applies to a running network, including the non-terrestrial network segment, and whether its report of success can be trusted. This paper proposes a hierarchical, multi-agent, intent-based system (IBS) in which a dedicated decision model can make decisions under infrastructure constraints, while the multi-domain mobile network verifies every decision and does not rely solely on agent reports. As a baseline for operational governance, we propose to deploy rollbacks and checkpoints: while domain agents act only through typed tools to guarantee bounded actions, every change is recorded as a checkpoint, and a plan succeeds only when the checks of each affected domain and of the end-to-end service pass; otherwise, it is rolled back. We employ Jev to replace the LLM as decision model in mapping actions to agents. We evaluate the system architecture on an emulated 6G testbed, i.e., with emulated terrestrial and non-terrestrial access, along with an independent oracle that observes the network states. The multi-agent IBS lowers the share of unsafe runs from 25-32% to 1122% and uses 2.5-3 times fewer LLM tokens, mainly because it refuses harmful intents and rolls back changes that break the service. However, 25-29% of the agent's PASS reports are not confirmed by the independent oracle. The Jev model we use maps actions 7 times faster than the LLM and slightly more accurately, though our test shows its confidence is not calibrated. GEO access changes the outcomes by only a few percent but stretches the 95th percentile of the reconnection time from 18s to 65s.",
+  "entry_id": "http://arxiv.org/abs/2612.11301v1",
+  "arxiv_id": "2612.11301v1",
+  "published_at": "2026-12-07T15:28:25Z",
+  "review": {
+    "why_selected": "이 논문은 운영 자동화와 관찰가능성 관점에서는 흥미롭다. 다만 철도 PHM과의 직접 연결은 약해서, 발행하더라도 내가 연결 해석을 붙여야 가치가 생기는 타입으로 판단했다.",
+    "interpretation": "이 논문은 성능 숫자보다 배치 위치를 봐야 한다. 어떤 센서를 받아 어떤 경보나 유지보수 판단으로 이어지는지 설명할 수 있을 때 비로소 블로그 글로서 의미가 생긴다.",
+    "applicability": "당장 현장에 꽂히는 타입은 아니고, 기존 글과 묶어서 해석형 포스트로 재구성할 때 더 힘을 받을 논문으로 본다.",
+    "caution": "초록만으로는 데이터셋 조건, 운영 제약, 오탐 비용 같은 실전 요소가 충분히 드러나지 않는다. 그래서 발행할 때는 어디까지 믿고 적용할 수 있는지 한계를 같이 말해야 한다.",
+    "verdict": "내 판단으로는 일단 archive에는 남겨둘 가치가 있지만, 지금 바로 발행하기보다는 연결 해석이 더 생길 때 쓰는 편이 낫다."
+  }
+}
