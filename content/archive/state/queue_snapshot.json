@@ -1,7 +1,49 @@
 {
-  "generated_at": "2026-12-08T10:59:11.181272+00:00",
-  "queued_count": 216,
+  "generated_at": "2026-12-11T15:17:24.018421+00:00",
+  "queued_count": 222,
   "queued_titles": [
+    {
+      "title": "Distributed learning-based contraction observer for interconnected autonomous nonlinear systems",
+      "topic": "agent-ops",
+      "date": "2026-12-10",
+      "slug": "261216833v1-distributed-learning-based-contraction-observer-for-intercon",
+      "review_verdict": "내 판단으로는 일단 archive에는 남겨둘 가치가 있지만, 지금 바로 발행하기보다는 연결 해석이 더 생길 때 쓰는 편이 낫다."
+    },
+    {
+      "title": "Retaining Truth while Correcting Errors: Pareto-Frontier Communication Topologies for LLM-Based Multi-Agent Systems",
+      "topic": "agent-ops",
+      "date": "2026-12-10",
+      "slug": "261216188v1-retaining-truth-while-correcting-errors-pareto-frontier-comm",
+      "review_verdict": "내 판단으로는 일단 archive에는 남겨둘 가치가 있지만, 지금 바로 발행하기보다는 연결 해석이 더 생길 때 쓰는 편이 낫다."
+    },
+    {
+      "title": "Fairness in Cooperative Coevolution: Ownership, Order, and Share",
+      "topic": "agent-ops",
+      "date": "2026-12-09",
+      "slug": "261215159v1-fairness-in-cooperative-coevolution-ownership-order-and-shar",
+      "review_verdict": "내 판단으로는 일단 archive에는 남겨둘 가치가 있지만, 지금 바로 발행하기보다는 연결 해석이 더 생길 때 쓰는 편이 낫다."
+    },
+    {
+      "title": "Artisan3D: Reconstructing 3D Indoor Scenes with Agents that Disambiguate Geometry, Materials, and Lighting",
+      "topic": "agent-ops",
+      "date": "2026-12-09",
+      "slug": "261214445v1-artisan3d-reconstructing-3d-indoor-scenes-with-agents-that-d",
+      "review_verdict": "내 판단으로는 일단 archive에는 남겨둘 가치가 있지만, 지금 바로 발행하기보다는 연결 해석이 더 생길 때 쓰는 편이 낫다."
+    },
+    {
+      "title": "Adaptive Sensing for Cooperative Multi-Agent Reinforcement Learning",
+      "topic": "agent-ops",
+      "date": "2026-12-09",
+      "slug": "261214359v1-adaptive-sensing-for-cooperative-multi-agent-reinforcement-l",
+      "review_verdict": "내 판단으로는 일단 archive에는 남겨둘 가치가 있지만, 지금 바로 발행하기보다는 연결 해석이 더 생길 때 쓰는 편이 낫다."
+    },
+    {
+      "title": "WorldRehearsal: A Training-Free Agent System for Control and Memory in Video World Models",
+      "topic": "agent-ops",
+      "date": "2026-12-08",
+      "slug": "261213168v2-worldrehearsal-a-training-free-agent-system-for-control-and",
+      "review_verdict": "내 판단으로는 일단 archive에는 남겨둘 가치가 있지만, 지금 바로 발행하기보다는 연결 해석이 더 생길 때 쓰는 편이 낫다."
+    },
     {
       "title": "Checkpoints and Rollbacks: Towards Operational Governance in Agentic AI Networking in 6G",
       "topic": "agent-ops",
@@ -308,48 +350,6 @@
       "topic": "agent-ops",
       "date": "2026-11-06",
       "slug": "261109372v1-enabling-privacy-preserving-natural-language-access-to-indus",
-      "review_verdict": "내 판단으로는 일단 archive에는 남겨둘 가치가 있지만, 지금 바로 발행하기보다는 연결 해석이 더 생길 때 쓰는 편이 낫다."
-    },
-    {
-      "title": "ABHBench: Evaluating Moral Decision-Making of Foundation Models from an Agentic Perspective",
-      "topic": "agent-ops",
-      "date": "2026-11-06",
-      "slug": "261109326v1-abhbench-evaluating-moral-decision-making-of-foundation-mode",
-      "review_verdict": "내 판단으로는 일단 archive에는 남겨둘 가치가 있지만, 지금 바로 발행하기보다는 연결 해석이 더 생길 때 쓰는 편이 낫다."
-    },
-    {
-      "title": "Can LLM Agents Learn to Test? Maintaining Scoped Experience as Testing Evidence for Mobile GUI Testing",
-      "topic": "agent-ops",
-      "date": "2026-11-04",
-      "slug": "261105873v1-can-llm-agents-learn-to-test-maintaining-scoped-experience-a",
-      "review_verdict": "내 판단으로는 일단 archive에는 남겨둘 가치가 있지만, 지금 바로 발행하기보다는 연결 해석이 더 생길 때 쓰는 편이 낫다."
-    },
-    {
-      "title": "Inter-Agent Influence: Evaluating Persuasion, Deception, and Coercion in Multi-Agent Systems",
-      "topic": "agent-ops",
-      "date": "2026-11-03",
-      "slug": "261104556v1-inter-agent-influence-evaluating-persuasion-deception-and-co",
-      "review_verdict": "내 판단으로는 일단 archive에는 남겨둘 가치가 있지만, 지금 바로 발행하기보다는 연결 해석이 더 생길 때 쓰는 편이 낫다."
-    },
-    {
-      "title": "Finite-Sample Convergence in Networked Average Reward MARL: Decentralization Pitfalls and Entropy Remedies",
-      "topic": "agent-ops",
-      "date": "2026-11-02",
-      "slug": "261104072v1-finite-sample-convergence-in-networked-average-reward-marl-d",
-      "review_verdict": "내 판단으로는 일단 archive에는 남겨둘 가치가 있지만, 지금 바로 발행하기보다는 연결 해석이 더 생길 때 쓰는 편이 낫다."
-    },
-    {
-      "title": "Reimagining computational quantum research with AI scientists",
-      "topic": "agent-ops",
-      "date": "2026-11-02",
-      "slug": "261102833v1-reimagining-computational-quantum-research-with-ai-scientist",
-      "review_verdict": "내 판단으로는 일단 archive에는 남겨둘 가치가 있지만, 지금 바로 발행하기보다는 연결 해석이 더 생길 때 쓰는 편이 낫다."
-    },
-    {
-      "title": "Closing the Dynamics Gap through Self-Directed Robotic Interaction",
-      "topic": "agent-ops",
-      "date": "2026-11-02",
-      "slug": "261102691v1-closing-the-dynamics-gap-through-self-directed-robotic-inter",
       "review_verdict": "내 판단으로는 일단 archive에는 남겨둘 가치가 있지만, 지금 바로 발행하기보다는 연결 해석이 더 생길 때 쓰는 편이 낫다."
     }
   ]
