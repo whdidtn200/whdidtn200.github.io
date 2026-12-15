@@ -1,7 +1,49 @@
 {
-  "generated_at": "2026-12-11T15:17:24.018421+00:00",
-  "queued_count": 222,
+  "generated_at": "2026-12-15T19:37:10.283294+00:00",
+  "queued_count": 228,
   "queued_titles": [
+    {
+      "title": "EarthArena: Benchmarking Agents on Real-world, Long-Horizon Scientific Tasks in Earth Observation",
+      "topic": "agent-ops",
+      "date": "2026-12-14",
+      "slug": "261222462v1-eartharena-benchmarking-agents-on-real-world-long-horizon-sc",
+      "review_verdict": "내 판단으로는 일단 archive에는 남겨둘 가치가 있지만, 지금 바로 발행하기보다는 연결 해석이 더 생길 때 쓰는 편이 낫다."
+    },
+    {
+      "title": "Emerge-ICL: A Unified Interaction Context for Robot Use Agent System",
+      "topic": "agent-ops",
+      "date": "2026-12-14",
+      "slug": "261222199v1-emerge-icl-a-unified-interaction-context-for-robot-use-agent",
+      "review_verdict": "내 판단으로는 일단 archive에는 남겨둘 가치가 있지만, 지금 바로 발행하기보다는 연결 해석이 더 생길 때 쓰는 편이 낫다."
+    },
+    {
+      "title": "ELG: Lineage-Aware Governance for Intent Fidelity in Multi-Agent Systems",
+      "topic": "agent-ops",
+      "date": "2026-12-14",
+      "slug": "261222093v1-elg-lineage-aware-governance-for-intent-fidelity-in-multi-ag",
+      "review_verdict": "내 판단으로는 일단 archive에는 남겨둘 가치가 있지만, 지금 바로 발행하기보다는 연결 해석이 더 생길 때 쓰는 편이 낫다."
+    },
+    {
+      "title": "Built for the Long Run: Sustained Mobile Manipulation under Incomplete Knowledge and Execution Uncertainty",
+      "topic": "agent-ops",
+      "date": "2026-12-14",
+      "slug": "261221816v1-built-for-the-long-run-sustained-mobile-manipulation-under-i",
+      "review_verdict": "내 판단으로는 일단 archive에는 남겨둘 가치가 있지만, 지금 바로 발행하기보다는 연결 해석이 더 생길 때 쓰는 편이 낫다."
+    },
+    {
+      "title": "SSGM: A Framework and Evaluation Protocol for Governed Memory in Agentic AI Systems",
+      "topic": "agent-ops",
+      "date": "2026-12-13",
+      "slug": "261220681v1-ssgm-a-framework-and-evaluation-protocol-for-governed-memory",
+      "review_verdict": "내 판단으로는 일단 archive에는 남겨둘 가치가 있지만, 지금 바로 발행하기보다는 연결 해석이 더 생길 때 쓰는 편이 낫다."
+    },
+    {
+      "title": "SILICONBENCH-V1.0: Benchmarking Agents on Full-Stack Front-to-Back Silicon Engineering",
+      "topic": "agent-ops",
+      "date": "2026-12-13",
+      "slug": "261220526v1-siliconbench-v10-benchmarking-agents-on-full-stack-front-to",
+      "review_verdict": "내 판단으로는 일단 archive에는 남겨둘 가치가 있지만, 지금 바로 발행하기보다는 연결 해석이 더 생길 때 쓰는 편이 낫다."
+    },
     {
       "title": "Distributed learning-based contraction observer for interconnected autonomous nonlinear systems",
       "topic": "agent-ops",
@@ -308,48 +350,6 @@
       "topic": "agent-ops",
       "date": "2026-11-10",
       "slug": "261114846v1-open-challenges-and-opportunities-in-human-agent-systems",
-      "review_verdict": "내 판단으로는 일단 archive에는 남겨둘 가치가 있지만, 지금 바로 발행하기보다는 연결 해석이 더 생길 때 쓰는 편이 낫다."
-    },
-    {
-      "title": "Dependable Long-Horizon LLM Agents: A Trajectory-Centered Empirical Study of Where Errors Enter and Which Controls Reach Them",
-      "topic": "agent-ops",
-      "date": "2026-11-09",
-      "slug": "261113254v1-dependable-long-horizon-llm-agents-a-trajectory-centered-emp",
-      "review_verdict": "내 판단으로는 일단 archive에는 남겨둘 가치가 있지만, 지금 바로 발행하기보다는 연결 해석이 더 생길 때 쓰는 편이 낫다."
-    },
-    {
-      "title": "SciMARS: Multi-Agent Recursive Self-Improvement for Closed-Loop Scientific Discovery",
-      "topic": "agent-ops",
-      "date": "2026-11-09",
-      "slug": "261112552v1-scimars-multi-agent-recursive-self-improvement-for-closed-lo",
-      "review_verdict": "내 판단으로는 일단 archive에는 남겨둘 가치가 있지만, 지금 바로 발행하기보다는 연결 해석이 더 생길 때 쓰는 편이 낫다."
-    },
-    {
-      "title": "Benchmarking language models and agents for scientific reasoning in evolving materials laboratories",
-      "topic": "agent-ops",
-      "date": "2026-11-09",
-      "slug": "261112014v1-benchmarking-language-models-and-agents-for-scientific-reaso",
-      "review_verdict": "내 판단으로는 일단 archive에는 남겨둘 가치가 있지만, 지금 바로 발행하기보다는 연결 해석이 더 생길 때 쓰는 편이 낫다."
-    },
-    {
-      "title": "Real-Time Threat Classification in Multi-Agent Systems via Topology-Coupled Hidden Markov Models",
-      "topic": "agent-ops",
-      "date": "2026-11-07",
-      "slug": "261110779v1-real-time-threat-classification-in-multi-agent-systems-via-t",
-      "review_verdict": "내 판단으로는 일단 archive에는 남겨둘 가치가 있지만, 지금 바로 발행하기보다는 연결 해석이 더 생길 때 쓰는 편이 낫다."
-    },
-    {
-      "title": "Coordinated Mixed-Precision KV Cache Quantization for Efficient LLM-based Multi-agent Systems",
-      "topic": "agent-ops",
-      "date": "2026-11-06",
-      "slug": "261110096v1-coordinated-mixed-precision-kv-cache-quantization-for-effici",
-      "review_verdict": "내 판단으로는 일단 archive에는 남겨둘 가치가 있지만, 지금 바로 발행하기보다는 연결 해석이 더 생길 때 쓰는 편이 낫다."
-    },
-    {
-      "title": "Enabling Privacy-Preserving Natural Language Access to Industrial Smart Meter Data",
-      "topic": "agent-ops",
-      "date": "2026-11-06",
-      "slug": "261109372v1-enabling-privacy-preserving-natural-language-access-to-indus",
       "review_verdict": "내 판단으로는 일단 archive에는 남겨둘 가치가 있지만, 지금 바로 발행하기보다는 연결 해석이 더 생길 때 쓰는 편이 낫다."
     }
   ]
