@@ -1,7 +1,35 @@
 {
-  "generated_at": "2026-12-15T19:37:10.283294+00:00",
-  "queued_count": 228,
+  "generated_at": "2026-12-18T05:31:16.490200+00:00",
+  "queued_count": 232,
   "queued_titles": [
+    {
+      "title": "Ashby-Tight Neuralese: Capacity Bounds, Spectral Tomography, and Provable Oversight for Multi-Agent Communication",
+      "topic": "agent-ops",
+      "date": "2026-12-16",
+      "slug": "261227502v1-ashby-tight-neuralese-capacity-bounds-spectral-tomography-an",
+      "review_verdict": "내 판단으로는 일단 archive에는 남겨둘 가치가 있지만, 지금 바로 발행하기보다는 연결 해석이 더 생길 때 쓰는 편이 낫다."
+    },
+    {
+      "title": "ModCue: Model-Based Failure Attribution for LLM-Based Multi-Agent Systems",
+      "topic": "agent-ops",
+      "date": "2026-12-16",
+      "slug": "261226013v1-modcue-model-based-failure-attribution-for-llm-based-multi-a",
+      "review_verdict": "내 판단으로는 일단 archive에는 남겨둘 가치가 있지만, 지금 바로 발행하기보다는 연결 해석이 더 생길 때 쓰는 편이 낫다."
+    },
+    {
+      "title": "The Resource That Is Not on the List: Human Attention in an Operating System Layer for Agentic AI",
+      "topic": "agent-ops",
+      "date": "2026-12-16",
+      "slug": "261226007v1-the-resource-that-is-not-on-the-list-human-attention-in-an-o",
+      "review_verdict": "내 판단으로는 일단 archive에는 남겨둘 가치가 있지만, 지금 바로 발행하기보다는 연결 해석이 더 생길 때 쓰는 편이 낫다."
+    },
+    {
+      "title": "Controlling False Discoveries via Auditing Scientific Agents",
+      "topic": "agent-ops",
+      "date": "2026-12-15",
+      "slug": "261223740v1-controlling-false-discoveries-via-auditing-scientific-agents",
+      "review_verdict": "내 판단으로는 일단 archive에는 남겨둘 가치가 있지만, 지금 바로 발행하기보다는 연결 해석이 더 생길 때 쓰는 편이 낫다."
+    },
     {
       "title": "EarthArena: Benchmarking Agents on Real-world, Long-Horizon Scientific Tasks in Earth Observation",
       "topic": "agent-ops",
@@ -322,34 +350,6 @@
       "topic": "agent-ops",
       "date": "2026-11-14",
       "slug": "261119078v1-assumeguarantee-contracts-for-the-compositional-multi-agent",
-      "review_verdict": "내 판단으로는 일단 archive에는 남겨둘 가치가 있지만, 지금 바로 발행하기보다는 연결 해석이 더 생길 때 쓰는 편이 낫다."
-    },
-    {
-      "title": "Do Verifier Judgments Survive Abstraction? Measuring Verification Transport for LLM Agent Evaluation",
-      "topic": "agent-ops",
-      "date": "2026-11-13",
-      "slug": "261118471v1-do-verifier-judgments-survive-abstraction-measuring-verifica",
-      "review_verdict": "내 판단으로는 일단 archive에는 남겨둘 가치가 있지만, 지금 바로 발행하기보다는 연결 해석이 더 생길 때 쓰는 편이 낫다."
-    },
-    {
-      "title": "DecArena: Evaluating Large-Scale Decentralized Multi-Agent Collaboration",
-      "topic": "agent-ops",
-      "date": "2026-11-11",
-      "slug": "261115521v1-decarena-evaluating-large-scale-decentralized-multi-agent-co",
-      "review_verdict": "내 판단으로는 일단 archive에는 남겨둘 가치가 있지만, 지금 바로 발행하기보다는 연결 해석이 더 생길 때 쓰는 편이 낫다."
-    },
-    {
-      "title": "CoLFA: Collaboration-Guided Lightweight Failure Attribution for LLM-Based Multi-Agent Systems",
-      "topic": "agent-ops",
-      "date": "2026-11-11",
-      "slug": "261114980v1-colfa-collaboration-guided-lightweight-failure-attribution-f",
-      "review_verdict": "내 판단으로는 일단 archive에는 남겨둘 가치가 있지만, 지금 바로 발행하기보다는 연결 해석이 더 생길 때 쓰는 편이 낫다."
-    },
-    {
-      "title": "Open Challenges and Opportunities in Human-Agent Systems",
-      "topic": "agent-ops",
-      "date": "2026-11-10",
-      "slug": "261114846v1-open-challenges-and-opportunities-in-human-agent-systems",
       "review_verdict": "내 판단으로는 일단 archive에는 남겨둘 가치가 있지만, 지금 바로 발행하기보다는 연결 해석이 더 생길 때 쓰는 편이 낫다."
     }
   ]

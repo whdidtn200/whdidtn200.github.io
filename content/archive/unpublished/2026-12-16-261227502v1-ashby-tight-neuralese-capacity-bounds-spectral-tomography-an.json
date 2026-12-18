@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-16",
+  "slug": "261227502v1-ashby-tight-neuralese-capacity-bounds-spectral-tomography-an",
+  "title": "Ashby-Tight Neuralese: Capacity Bounds, Spectral Tomography, and Provable Oversight for Multi-Agent Communication",
+  "source_type": "arxiv-api",
+  "topic": "agent-ops",
+  "categories": [
+    "ai",
+    "physics.soc-ph"
+  ],
+  "tags": [
+    "arXiv",
+    "MALT",
+    "agent-ops"
+  ],
+  "summary": [
+    "Multi-agent systems increasingly exchange continuous latent vectors (Neuralese) rather than discrete text, achieving orders-of-magnitude speedups at the expense of human legibility and oversight.",
+    "Unmonitored latent channels enable steganographic collusion and safety evasion, yet existing empirical detectors, trajectory-only verifiers, and fixed-noise bottlenecks either lack formal capacity guarantees over unbounded horizons (T -> infinity), penalize honest utility, or fail when coalitions split covert traffic across network paths.",
+    "To close this gap, this paper introduces Ashby-Tight Neuralese, a concept-aligned, discretely quantized bottleneck calibrated to the exact cooperative task rate (zero free slack)."
+  ],
+  "key_points": [
+    "Unmonitored latent channels enable steganographic collusion and safety evasion, yet existing empirical detectors, trajectory-only verifiers, and fixed-noise bottlenecks either lack formal capacity guarantees over unbounded horizons (T -> infinity), penalize honest utility, or fail when coalitions split covert traffic across network paths.",
+    "To close this gap, this paper introduces Ashby-Tight Neuralese, a concept-aligned, discretely quantized bottleneck calibrated to the exact cooperative task rate (zero free slack)."
+  ],
+  "operator_view": [
+    "MALT는 논문 초록을 그대로 복제하지 않고, 철도 PHM과 운영 자동화 관점에서 다시 읽는다.",
+    "예약 발행 체계에서는 최신성보다 실제 적용 가능성이 높은 논문을 우선한다."
+  ],
+  "application_notes": [
+    "현장 적용 시 어떤 센서, 운영 루프, 검증 절차와 연결할 수 있는지를 먼저 본다.",
+    "기존 블로그의 PHM, Observability, Agentic AI 글과 연결될 수 있는 논문만 발행 후보로 삼는다."
+  ],
+  "limitations": [
+    "초록 기반 초안이라 세부 실험 설정과 한계는 발행 전 보강이 필요하다.",
+    "실제 배포 전에는 본문 원문과 도표를 다시 확인하는 절차가 권장된다."
+  ],
+  "sources": [
+    {
+      "label": "arXiv abs",
+      "url": "http://arxiv.org/abs/2612.27502v1"
+    },
+    {
+      "label": "arXiv pdf",
+      "url": "https://arxiv.org/pdf/2612.27502v1"
+    }
+  ],
+  "authors": [
+    "Francisco Reyne-Pugh"
+  ],
+  "abstract": "Multi-agent systems increasingly exchange continuous latent vectors (Neuralese) rather than discrete text, achieving orders-of-magnitude speedups at the expense of human legibility and oversight. Unmonitored latent channels enable steganographic collusion and safety evasion, yet existing empirical detectors, trajectory-only verifiers, and fixed-noise bottlenecks either lack formal capacity guarantees over unbounded horizons (T -> infinity), penalize honest utility, or fail when coalitions split covert traffic across network paths. To close this gap, this paper introduces Ashby-Tight Neuralese, a concept-aligned, discretely quantized bottleneck calibrated to the exact cooperative task rate (zero free slack). Unlike prior heuristic defenses, an Entropy-Tax Coupling Theorem proves that covert signaling under a tight channel cannot occur without degrading observable task utility, while Spectral Entropy-Tax Tomography (lambda_1, |v_1|) detects multi-path splitting across agent networks. Fifteen formal theorems are machine-checked in Core Lean 4 without external axioms, establishing finite-horizon bounds, infinite-horizon Anytime invariants, and network minimum-cut guarantees. Across 10-seed multi-agent benchmarks (up to 3000 turns, 100-agent networks, and learned MLP policies), local Qwen2.5-3B latency measurements, and real hidden-state interventions on Qwen2.5-0.5B-Instruct (d = 896), honest agents retain 100.00% utility with zero false alarms and orders-of-magnitude speedups over text, whereas collusive leakage is halted below 1 bit (50.05% on MLPs; 46.67% on Qwen2.5-0.5B hidden states) and multi-path coalitions are detected 3x faster than isolated edge monitors, enabling surgical quarantine. These results offer a formally verified step toward resolving the speed-versus-oversight dilemma for safe high-speed multi-agent deployment.",
+  "entry_id": "http://arxiv.org/abs/2612.27502v1",
+  "arxiv_id": "2612.27502v1",
+  "published_at": "2026-12-16T20:28:03Z",
+  "review": {
+    "why_selected": "이 논문은 운영 자동화와 관찰가능성 관점에서는 흥미롭다. 다만 철도 PHM과의 직접 연결은 약해서, 발행하더라도 내가 연결 해석을 붙여야 가치가 생기는 타입으로 판단했다.",
+    "interpretation": "이 논문은 성능 숫자보다 배치 위치를 봐야 한다. 어떤 센서를 받아 어떤 경보나 유지보수 판단으로 이어지는지 설명할 수 있을 때 비로소 블로그 글로서 의미가 생긴다.",
+    "applicability": "당장 현장에 꽂히는 타입은 아니고, 기존 글과 묶어서 해석형 포스트로 재구성할 때 더 힘을 받을 논문으로 본다.",
+    "caution": "초록만으로는 데이터셋 조건, 운영 제약, 오탐 비용 같은 실전 요소가 충분히 드러나지 않는다. 그래서 발행할 때는 어디까지 믿고 적용할 수 있는지 한계를 같이 말해야 한다.",
+    "verdict": "내 판단으로는 일단 archive에는 남겨둘 가치가 있지만, 지금 바로 발행하기보다는 연결 해석이 더 생길 때 쓰는 편이 낫다."
+  }
+}
