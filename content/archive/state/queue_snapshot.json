@@ -1,7 +1,42 @@
 {
-  "generated_at": "2026-12-18T05:31:16.490200+00:00",
-  "queued_count": 232,
+  "generated_at": "2026-12-22T06:48:36.037994+00:00",
+  "queued_count": 237,
   "queued_titles": [
+    {
+      "title": "Videopus: Parallel Multimodal Evidence Seeking for Long-Horizon Video Understanding",
+      "topic": "agent-ops",
+      "date": "2026-12-20",
+      "slug": "261233620v1-videopus-parallel-multimodal-evidence-seeking-for-long-horiz",
+      "review_verdict": "내 판단으로는 일단 archive에는 남겨둘 가치가 있지만, 지금 바로 발행하기보다는 연결 해석이 더 생길 때 쓰는 편이 낫다."
+    },
+    {
+      "title": "Localized Deep Neural Actor-Critic for Decentralized Multi-Agent Reinforcement Learning: Finite-Time Global Convergence Guarantees",
+      "topic": "agent-ops",
+      "date": "2026-12-20",
+      "slug": "261233575v1-localized-deep-neural-actor-critic-for-decentralized-multi-a",
+      "review_verdict": "내 판단으로는 일단 archive에는 남겨둘 가치가 있지만, 지금 바로 발행하기보다는 연결 해석이 더 생길 때 쓰는 편이 낫다."
+    },
+    {
+      "title": "Agent-Polycube: An AI-Agent-Guided CAD-to-IGA Framework for Polycube, All-Hexahedral Control Mesh, and Volumetric Spline Construction",
+      "topic": "agent-ops",
+      "date": "2026-12-19",
+      "slug": "261232092v1-agent-polycube-an-ai-agent-guided-cad-to-iga-framework-for-p",
+      "review_verdict": "내 판단으로는 일단 archive에는 남겨둘 가치가 있지만, 지금 바로 발행하기보다는 연결 해석이 더 생길 때 쓰는 편이 낫다."
+    },
+    {
+      "title": "VLTF: Learning Transfer Functions from Volumes and Language",
+      "topic": "agent-ops",
+      "date": "2026-12-19",
+      "slug": "261232013v1-vltf-learning-transfer-functions-from-volumes-and-language",
+      "review_verdict": "내 판단으로는 일단 archive에는 남겨둘 가치가 있지만, 지금 바로 발행하기보다는 연결 해석이 더 생길 때 쓰는 편이 낫다."
+    },
+    {
+      "title": "Targeted Reinforcement Learning via Agentic Programmatic Exploration",
+      "topic": "agent-ops",
+      "date": "2026-12-17",
+      "slug": "261229497v1-targeted-reinforcement-learning-via-agentic-programmatic-exp",
+      "review_verdict": "내 판단으로는 일단 archive에는 남겨둘 가치가 있지만, 지금 바로 발행하기보다는 연결 해석이 더 생길 때 쓰는 편이 낫다."
+    },
     {
       "title": "Ashby-Tight Neuralese: Capacity Bounds, Spectral Tomography, and Provable Oversight for Multi-Agent Communication",
       "topic": "agent-ops",
@@ -315,41 +350,6 @@
       "topic": "agent-ops",
       "date": "2026-11-17",
       "slug": "261122323v1-agent-trajectories-as-evidence-for-software-quality-assuranc",
-      "review_verdict": "내 판단으로는 일단 archive에는 남겨둘 가치가 있지만, 지금 바로 발행하기보다는 연결 해석이 더 생길 때 쓰는 편이 낫다."
-    },
-    {
-      "title": "RAG in a Trenchcoat: When Minimal Memory Is Enough for Agentic Systems, and When It Isn't",
-      "topic": "agent-ops",
-      "date": "2026-11-17",
-      "slug": "261122179v1-rag-in-a-trenchcoat-when-minimal-memory-is-enough-for-agenti",
-      "review_verdict": "내 판단으로는 일단 archive에는 남겨둘 가치가 있지만, 지금 바로 발행하기보다는 연결 해석이 더 생길 때 쓰는 편이 낫다."
-    },
-    {
-      "title": "Efficient Modeling of Multi-Agent Systems via Structure-Aware Physics-Informed Learning",
-      "topic": "agent-ops",
-      "date": "2026-11-16",
-      "slug": "261121404v1-efficient-modeling-of-multi-agent-systems-via-structure-awar",
-      "review_verdict": "내 판단으로는 일단 archive에는 남겨둘 가치가 있지만, 지금 바로 발행하기보다는 연결 해석이 더 생길 때 쓰는 편이 낫다."
-    },
-    {
-      "title": "When Does Interaction Help? Toward a Reynolds Number for Collective Intelligence",
-      "topic": "agent-ops",
-      "date": "2026-11-16",
-      "slug": "261120773v1-when-does-interaction-help-toward-a-reynolds-number-for-coll",
-      "review_verdict": "내 판단으로는 일단 archive에는 남겨둘 가치가 있지만, 지금 바로 발행하기보다는 연결 해석이 더 생길 때 쓰는 편이 낫다."
-    },
-    {
-      "title": "Autonomous Multi-modal Agents for ITOps Observability",
-      "topic": "agent-ops",
-      "date": "2026-11-15",
-      "slug": "261119982v1-autonomous-multi-modal-agents-for-itops-observability",
-      "review_verdict": "내 판단으로는 일단 archive에는 남겨둘 가치가 있지만, 지금 바로 발행하기보다는 연결 해석이 더 생길 때 쓰는 편이 낫다."
-    },
-    {
-      "title": "Assume/Guarantee Contracts for the Compositional Multi-Agent Reinforcement Learning of Heterogeneous Teams",
-      "topic": "agent-ops",
-      "date": "2026-11-14",
-      "slug": "261119078v1-assumeguarantee-contracts-for-the-compositional-multi-agent",
       "review_verdict": "내 판단으로는 일단 archive에는 남겨둘 가치가 있지만, 지금 바로 발행하기보다는 연결 해석이 더 생길 때 쓰는 편이 낫다."
     }
   ]

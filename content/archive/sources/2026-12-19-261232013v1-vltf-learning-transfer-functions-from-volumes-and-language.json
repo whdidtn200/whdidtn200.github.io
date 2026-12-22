@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-19",
+  "slug": "261232013v1-vltf-learning-transfer-functions-from-volumes-and-language",
+  "title": "VLTF: Learning Transfer Functions from Volumes and Language",
+  "source_type": "arxiv-api",
+  "topic": "agent-ops",
+  "categories": [
+    "ai",
+    "cs.GR"
+  ],
+  "tags": [
+    "arXiv",
+    "MALT",
+    "agent-ops"
+  ],
+  "summary": [
+    "Transfer functions (TFs) determine which structures become visible in direct volume rendering.",
+    "Designing them for specific observation goals requires balancing target visibility, surrounding context, and occlusion through iterative adjustment and visual assessment.",
+    "Agentic systems automate this process but require repeated rendering and multimodal model calls, increasing latency and token consumption."
+  ],
+  "key_points": [
+    "Designing them for specific observation goals requires balancing target visibility, surrounding context, and occlusion through iterative adjustment and visual assessment.",
+    "Agentic systems automate this process but require repeated rendering and multimodal model calls, increasing latency and token consumption."
+  ],
+  "operator_view": [
+    "MALT는 논문 초록을 그대로 복제하지 않고, 철도 PHM과 운영 자동화 관점에서 다시 읽는다.",
+    "예약 발행 체계에서는 최신성보다 실제 적용 가능성이 높은 논문을 우선한다."
+  ],
+  "application_notes": [
+    "현장 적용 시 어떤 센서, 운영 루프, 검증 절차와 연결할 수 있는지를 먼저 본다.",
+    "기존 블로그의 PHM, Observability, Agentic AI 글과 연결될 수 있는 논문만 발행 후보로 삼는다."
+  ],
+  "limitations": [
+    "초록 기반 초안이라 세부 실험 설정과 한계는 발행 전 보강이 필요하다.",
+    "실제 배포 전에는 본문 원문과 도표를 다시 확인하는 절차가 권장된다."
+  ],
+  "sources": [
+    {
+      "label": "arXiv abs",
+      "url": "http://arxiv.org/abs/2612.32013v1"
+    },
+    {
+      "label": "arXiv pdf",
+      "url": "https://arxiv.org/pdf/2612.32013v1"
+    }
+  ],
+  "authors": [
+    "Qibiao Li",
+    "Yuxuan Wang",
+    "Jingyu Wu",
+    "Hongbo Gao",
+    "Ligang Liu",
+    "Youcheng Cai"
+  ],
+  "abstract": "Transfer functions (TFs) determine which structures become visible in direct volume rendering. Designing them for specific observation goals requires balancing target visibility, surrounding context, and occlusion through iterative adjustment and visual assessment. Agentic systems automate this process but require repeated rendering and multimodal model calls, increasing latency and token consumption. We present VLTF, a conditional diffusion model that generates TFs from volumes and natural-language intents. To address the scarcity of paired supervision, we construct VLTFDataset through offline intent planning, agentic TF search, and vision-language review. VLTF jointly generates a compact set of B-spline coefficients conditioned on spatial, histogram, and language features, yielding continuous opacity TFs. Histogram-Coefficient Alignment links each coefficient to histogram statistics over its basis support, connecting volume content to scalar-domain parameters. Experiments on medical and scientific volumes demonstrate intent-dependent visualization, with TF generation averaging 0.453 s per task on a single A100 without online LLM calls.",
+  "entry_id": "http://arxiv.org/abs/2612.32013v1",
+  "arxiv_id": "2612.32013v1",
+  "published_at": "2026-12-19T06:40:01Z",
+  "review": {
+    "why_selected": "주제는 블로그 범위 안에 있지만, 제목만으로 현장 가치가 즉시 드러나는 논문은 아니다. 그래서 발행 여부는 내가 실무 연결고리를 얼마나 분명하게 설명할 수 있는지에 달려 있다고 봤다.",
+    "interpretation": "내가 이 논문에서 중요하게 보는 건 알고리즘 이름보다도 `운영 중 변하는 데이터에 버틸 수 있는가`다. 철도처럼 계절, 속도, 하중, 노선 상태가 흔들리는 환경에서는 오프라인 정확도보다 온라인 적응력이 더 실질적인 경쟁력이다.",
+    "applicability": "당장 현장에 꽂히는 타입은 아니고, 기존 글과 묶어서 해석형 포스트로 재구성할 때 더 힘을 받을 논문으로 본다.",
+    "caution": "이런 류의 논문은 정리와 분류의 가치가 크지만, 그대로 발행하면 요약문처럼 보이기 쉽다. 그래서 반드시 내가 왜 이 분류가 중요한지 해석을 덧붙여야 한다.",
+    "verdict": "내 판단으로는 일단 archive에는 남겨둘 가치가 있지만, 지금 바로 발행하기보다는 연결 해석이 더 생길 때 쓰는 편이 낫다."
+  }
+}
