@@ -1,7 +1,49 @@
 {
-  "generated_at": "2026-12-22T06:48:36.037994+00:00",
-  "queued_count": 237,
+  "generated_at": "2026-12-25T06:18:14.561945+00:00",
+  "queued_count": 243,
   "queued_titles": [
+    {
+      "title": "Modelling Trust through Interaction: Value-Based Reasoning for Trust Evaluation",
+      "topic": "agent-ops",
+      "date": "2026-12-23",
+      "slug": "261239527v1-modelling-trust-through-interaction-value-based-reasoning-fo",
+      "review_verdict": "내 판단으로는 일단 archive에는 남겨둘 가치가 있지만, 지금 바로 발행하기보다는 연결 해석이 더 생길 때 쓰는 편이 낫다."
+    },
+    {
+      "title": "Resource Cloaking: Injecting Content to Trigger Safeguards and Deny Agentic Auditing",
+      "topic": "agent-ops",
+      "date": "2026-12-23",
+      "slug": "261239062v1-resource-cloaking-injecting-content-to-trigger-safeguards-an",
+      "review_verdict": "내 판단으로는 일단 archive에는 남겨둘 가치가 있지만, 지금 바로 발행하기보다는 연결 해석이 더 생길 때 쓰는 편이 낫다."
+    },
+    {
+      "title": "ComAgent3D: An Agentic System for Point Cloud Completion in the Wild",
+      "topic": "agent-ops",
+      "date": "2026-12-23",
+      "slug": "261238553v1-comagent3d-an-agentic-system-for-point-cloud-completion-in-t",
+      "review_verdict": "내 판단으로는 일단 archive에는 남겨둘 가치가 있지만, 지금 바로 발행하기보다는 연결 해석이 더 생길 때 쓰는 편이 낫다."
+    },
+    {
+      "title": "Arguing about Responsibility: Defeasible Responsibility Attribution in Probabilistic Multiagent Systems with Imperfect Information",
+      "topic": "agent-ops",
+      "date": "2026-12-22",
+      "slug": "261237674v1-arguing-about-responsibility-defeasible-responsibility-attri",
+      "review_verdict": "내 판단으로는 일단 archive에는 남겨둘 가치가 있지만, 지금 바로 발행하기보다는 연결 해석이 더 생길 때 쓰는 편이 낫다."
+    },
+    {
+      "title": "Value Anchored Reinforcement Learning in Many-Agent Systems",
+      "topic": "agent-ops",
+      "date": "2026-12-22",
+      "slug": "261237546v1-value-anchored-reinforcement-learning-in-many-agent-systems",
+      "review_verdict": "내 판단으로는 이 논문은 보관만 할 후보가 아니라, 해석을 붙여 발행할 만한 가치가 있다."
+    },
+    {
+      "title": "StateBundle: Cause-Centered Evidence Selection for Agentic Data-Center Operations",
+      "topic": "agent-ops",
+      "date": "2026-12-22",
+      "slug": "261237361v1-statebundle-cause-centered-evidence-selection-for-agentic-da",
+      "review_verdict": "내 판단으로는 일단 archive에는 남겨둘 가치가 있지만, 지금 바로 발행하기보다는 연결 해석이 더 생길 때 쓰는 편이 낫다."
+    },
     {
       "title": "Videopus: Parallel Multimodal Evidence Seeking for Long-Horizon Video Understanding",
       "topic": "agent-ops",
@@ -308,48 +350,6 @@
       "topic": "agent-ops",
       "date": "2026-11-20",
       "slug": "261127646v1-moha-model-conditioned-harness-adaptation-for-long-video-age",
-      "review_verdict": "내 판단으로는 일단 archive에는 남겨둘 가치가 있지만, 지금 바로 발행하기보다는 연결 해석이 더 생길 때 쓰는 편이 낫다."
-    },
-    {
-      "title": "$γ$-Scape: An Agent-Centric World for Mobile Embodied Intelligence",
-      "topic": "agent-ops",
-      "date": "2026-11-20",
-      "slug": "261127306v1-scape-an-agent-centric-world-for-mobile-embodied-intelligenc",
-      "review_verdict": "내 판단으로는 일단 archive에는 남겨둘 가치가 있지만, 지금 바로 발행하기보다는 연결 해석이 더 생길 때 쓰는 편이 낫다."
-    },
-    {
-      "title": "RemoteEvolver: Expanding Earth Observation Capabilities through Agent Harness Evolution",
-      "topic": "agent-ops",
-      "date": "2026-11-20",
-      "slug": "261127110v1-remoteevolver-expanding-earth-observation-capabilities-throu",
-      "review_verdict": "내 판단으로는 일단 archive에는 남겨둘 가치가 있지만, 지금 바로 발행하기보다는 연결 해석이 더 생길 때 쓰는 편이 낫다."
-    },
-    {
-      "title": "ACaM: Automated Capability Modeling for Agentic AI Security",
-      "topic": "agent-ops",
-      "date": "2026-11-17",
-      "slug": "261123507v1-acam-automated-capability-modeling-for-agentic-ai-security",
-      "review_verdict": "내 판단으로는 일단 archive에는 남겨둘 가치가 있지만, 지금 바로 발행하기보다는 연결 해석이 더 생길 때 쓰는 편이 낫다."
-    },
-    {
-      "title": "TRACE-MAS: Diagnosing and Repairing Collaboration Failures in Multi-Agent Systems",
-      "topic": "agent-ops",
-      "date": "2026-11-17",
-      "slug": "261123362v1-trace-mas-diagnosing-and-repairing-collaboration-failures-in",
-      "review_verdict": "내 판단으로는 일단 archive에는 남겨둘 가치가 있지만, 지금 바로 발행하기보다는 연결 해석이 더 생길 때 쓰는 편이 낫다."
-    },
-    {
-      "title": "Exploiting Aggregate Feedback for Decentralized Equilibrium Learning in Markov Games: A Smart Grid Application",
-      "topic": "agent-ops",
-      "date": "2026-11-17",
-      "slug": "261122762v1-exploiting-aggregate-feedback-for-decentralized-equilibrium",
-      "review_verdict": "내 판단으로는 일단 archive에는 남겨둘 가치가 있지만, 지금 바로 발행하기보다는 연결 해석이 더 생길 때 쓰는 편이 낫다."
-    },
-    {
-      "title": "Agent Trajectories as Evidence for Software Quality Assurance",
-      "topic": "agent-ops",
-      "date": "2026-11-17",
-      "slug": "261122323v1-agent-trajectories-as-evidence-for-software-quality-assuranc",
       "review_verdict": "내 판단으로는 일단 archive에는 남겨둘 가치가 있지만, 지금 바로 발행하기보다는 연결 해석이 더 생길 때 쓰는 편이 낫다."
     }
   ]
