@@ -1,7 +1,21 @@
 {
-  "generated_at": "2026-12-25T06:18:14.561945+00:00",
-  "queued_count": 243,
+  "generated_at": "2026-12-29T07:18:03.402165+00:00",
+  "queued_count": 245,
   "queued_titles": [
+    {
+      "title": "How Does Communication Fail in Distributed Runtime Agent Coordination?",
+      "topic": "agent-ops",
+      "date": "2026-12-27",
+      "slug": "261243804v1-how-does-communication-fail-in-distributed-runtime-agent-coo",
+      "review_verdict": "내 판단으로는 일단 archive에는 남겨둘 가치가 있지만, 지금 바로 발행하기보다는 연결 해석이 더 생길 때 쓰는 편이 낫다."
+    },
+    {
+      "title": "Coalitional strategic abilities and coordination in concurrent multi-player games",
+      "topic": "agent-ops",
+      "date": "2026-12-27",
+      "slug": "261243472v1-coalitional-strategic-abilities-and-coordination-in-concurre",
+      "review_verdict": "내 판단으로는 일단 archive에는 남겨둘 가치가 있지만, 지금 바로 발행하기보다는 연결 해석이 더 생길 때 쓰는 편이 낫다."
+    },
     {
       "title": "Modelling Trust through Interaction: Value-Based Reasoning for Trust Evaluation",
       "topic": "agent-ops",
@@ -336,20 +350,6 @@
       "topic": "agent-ops",
       "date": "2026-11-21",
       "slug": "261129079v1-factory-simulator-a-process-oriented-environment-for-evaluat",
-      "review_verdict": "내 판단으로는 일단 archive에는 남겨둘 가치가 있지만, 지금 바로 발행하기보다는 연결 해석이 더 생길 때 쓰는 편이 낫다."
-    },
-    {
-      "title": "Learning a Rule Bank to Revise 3D CT Reports with Independent Evidence",
-      "topic": "agent-ops",
-      "date": "2026-11-20",
-      "slug": "261128281v1-learning-a-rule-bank-to-revise-3d-ct-reports-with-independen",
-      "review_verdict": "내 판단으로는 일단 archive에는 남겨둘 가치가 있지만, 지금 바로 발행하기보다는 연결 해석이 더 생길 때 쓰는 편이 낫다."
-    },
-    {
-      "title": "MoHA: Model-Conditioned Harness Adaptation for Long-Video Agents",
-      "topic": "agent-ops",
-      "date": "2026-11-20",
-      "slug": "261127646v1-moha-model-conditioned-harness-adaptation-for-long-video-age",
       "review_verdict": "내 판단으로는 일단 archive에는 남겨둘 가치가 있지만, 지금 바로 발행하기보다는 연결 해석이 더 생길 때 쓰는 편이 낫다."
     }
   ]
