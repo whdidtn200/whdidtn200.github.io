@@ -1,7 +1,35 @@
 {
-  "generated_at": "2026-12-29T07:18:03.402165+00:00",
-  "queued_count": 245,
+  "generated_at": "2027-01-01T07:06:52.222450+00:00",
+  "queued_count": 249,
   "queued_titles": [
+    {
+      "title": "Can We Catch Silent Handoff Failures in Agent Teams Before Code Exists? A Metamorphic Testing Approach",
+      "topic": "agent-ops",
+      "date": "2026-12-31",
+      "slug": "261251150v1-can-we-catch-silent-handoff-failures-in-agent-teams-before-c",
+      "review_verdict": "내 판단으로는 일단 archive에는 남겨둘 가치가 있지만, 지금 바로 발행하기보다는 연결 해석이 더 생길 때 쓰는 편이 낫다."
+    },
+    {
+      "title": "StickRUA: From Mind to Humanoid Motion with Stick Figures",
+      "topic": "agent-ops",
+      "date": "2026-12-31",
+      "slug": "261250021v1-stickrua-from-mind-to-humanoid-motion-with-stick-figures",
+      "review_verdict": "내 판단으로는 일단 archive에는 남겨둘 가치가 있지만, 지금 바로 발행하기보다는 연결 해석이 더 생길 때 쓰는 편이 낫다."
+    },
+    {
+      "title": "Claim vs. State: Evidence-Conditioned Recovery and Shared-Error Consensus in Multi-Agent Systems under Partial Observation",
+      "topic": "agent-ops",
+      "date": "2026-12-29",
+      "slug": "261245840v1-claim-vs-state-evidence-conditioned-recovery-and-shared-erro",
+      "review_verdict": "내 판단으로는 일단 archive에는 남겨둘 가치가 있지만, 지금 바로 발행하기보다는 연결 해석이 더 생길 때 쓰는 편이 낫다."
+    },
+    {
+      "title": "Win the Whole, Not Every Individual: Efficient Compression of a Multi-Agent System",
+      "topic": "agent-ops",
+      "date": "2026-12-27",
+      "slug": "261247318v1-win-the-whole-not-every-individual-efficient-compression-of",
+      "review_verdict": "내 판단으로는 일단 archive에는 남겨둘 가치가 있지만, 지금 바로 발행하기보다는 연결 해석이 더 생길 때 쓰는 편이 낫다."
+    },
     {
       "title": "How Does Communication Fail in Distributed Runtime Agent Coordination?",
       "topic": "agent-ops",
@@ -322,34 +350,6 @@
       "topic": "agent-ops",
       "date": "2026-11-25",
       "slug": "261135332v1-stage-med-a-multi-agent-framework-for-interactive-medical-di",
-      "review_verdict": "내 판단으로는 일단 archive에는 남겨둘 가치가 있지만, 지금 바로 발행하기보다는 연결 해석이 더 생길 때 쓰는 편이 낫다."
-    },
-    {
-      "title": "EviCraft: Can Minecraft Agents Find What They Cannot See?",
-      "topic": "agent-ops",
-      "date": "2026-11-24",
-      "slug": "261132765v1-evicraft-can-minecraft-agents-find-what-they-cannot-see",
-      "review_verdict": "내 판단으로는 일단 archive에는 남겨둘 가치가 있지만, 지금 바로 발행하기보다는 연결 해석이 더 생길 때 쓰는 편이 낫다."
-    },
-    {
-      "title": "Cost-Sensitive Reversibility of Non-Deterministic Actions",
-      "topic": "agent-ops",
-      "date": "2026-11-23",
-      "slug": "261130399v1-cost-sensitive-reversibility-of-non-deterministic-actions",
-      "review_verdict": "내 판단으로는 일단 archive에는 남겨둘 가치가 있지만, 지금 바로 발행하기보다는 연결 해석이 더 생길 때 쓰는 편이 낫다."
-    },
-    {
-      "title": "Evolutionary AI Control: Population-Level Safety Under Reproduction, Heredity, and Selection",
-      "topic": "agent-ops",
-      "date": "2026-11-22",
-      "slug": "261131312v1-evolutionary-ai-control-population-level-safety-under-reprod",
-      "review_verdict": "내 판단으로는 일단 archive에는 남겨둘 가치가 있지만, 지금 바로 발행하기보다는 연결 해석이 더 생길 때 쓰는 편이 낫다."
-    },
-    {
-      "title": "Factory-simulator: A process-oriented environment for evaluating manufacturing decisions against optimisation-based references",
-      "topic": "agent-ops",
-      "date": "2026-11-21",
-      "slug": "261129079v1-factory-simulator-a-process-oriented-environment-for-evaluat",
       "review_verdict": "내 판단으로는 일단 archive에는 남겨둘 가치가 있지만, 지금 바로 발행하기보다는 연결 해석이 더 생길 때 쓰는 편이 낫다."
     }
   ]
